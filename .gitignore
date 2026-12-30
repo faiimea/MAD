@@ -1,0 +1,43 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets, checkpoints and training outputs
+/data/archives/
+/data/frames/
+/weights/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+*.log
+wandb/
+tensorboard/
+
+# Inputs distributed in MoDA_figure_assets.zip
+/figure_source/2b/Real/
+/figure_source/2b/Deepfake/
+/figure_source/2b/MAD/
+/figure_source/2b/models/
+/figure_source/3b/data/*.npy

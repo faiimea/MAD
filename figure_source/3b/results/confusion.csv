@@ -1,0 +1,151 @@
+method,paired,split,actual,MusePose,MimicMotion,Animate Anyone
+original,1,dev,MusePose,106,5,9
+original,1,dev,MimicMotion,9,106,5
+original,1,dev,Animate Anyone,25,0,95
+original,1,test,MusePose,82,5,12
+original,1,test,MimicMotion,10,88,1
+original,1,test,Animate Anyone,7,0,92
+original,1,reserve,MusePose,79,4,7
+original,1,reserve,MimicMotion,11,76,3
+original,1,reserve,Animate Anyone,14,1,75
+original,1,matched,MusePose,26,0,4
+original,1,matched,MimicMotion,3,26,1
+original,1,matched,Animate Anyone,1,0,29
+original,1,white,MusePose,25,4,1
+original,1,white,MimicMotion,8,22,0
+original,1,white,Animate Anyone,0,0,30
+original,0,dev,MusePose,6,69,45
+original,0,dev,MimicMotion,0,98,22
+original,0,dev,Animate Anyone,6,41,73
+original,0,test,MusePose,0,38,61
+original,0,test,MimicMotion,0,77,22
+original,0,test,Animate Anyone,0,14,85
+original,0,reserve,MusePose,4,45,41
+original,0,reserve,MimicMotion,0,72,18
+original,0,reserve,Animate Anyone,4,21,65
+original,0,matched,MusePose,0,4,26
+original,0,matched,MimicMotion,0,21,9
+original,0,matched,Animate Anyone,0,2,28
+original,0,white,MusePose,0,20,10
+original,0,white,MimicMotion,0,30,0
+original,0,white,Animate Anyone,0,2,28
+band,1,dev,MusePose,106,3,11
+band,1,dev,MimicMotion,4,115,1
+band,1,dev,Animate Anyone,26,0,94
+band,1,test,MusePose,83,3,13
+band,1,test,MimicMotion,9,90,0
+band,1,test,Animate Anyone,6,1,92
+band,1,reserve,MusePose,81,1,8
+band,1,reserve,MimicMotion,3,87,0
+band,1,reserve,Animate Anyone,14,1,75
+band,1,matched,MusePose,26,0,4
+band,1,matched,MimicMotion,1,29,0
+band,1,matched,Animate Anyone,1,0,29
+band,1,white,MusePose,26,3,1
+band,1,white,MimicMotion,7,23,0
+band,1,white,Animate Anyone,0,0,30
+band,0,dev,MusePose,49,32,39
+band,0,dev,MimicMotion,6,94,20
+band,0,dev,Animate Anyone,45,9,66
+band,0,test,MusePose,25,15,59
+band,0,test,MimicMotion,13,65,21
+band,0,test,Animate Anyone,25,1,73
+band,0,reserve,MusePose,33,18,39
+band,0,reserve,MimicMotion,3,68,19
+band,0,reserve,Animate Anyone,18,9,63
+band,0,matched,MusePose,1,3,26
+band,0,matched,MimicMotion,0,20,10
+band,0,matched,Animate Anyone,2,0,28
+band,0,white,MusePose,1,21,8
+band,0,white,MimicMotion,0,30,0
+band,0,white,Animate Anyone,0,2,28
+original48,1,dev,MusePose,107,4,9
+original48,1,dev,MimicMotion,11,105,4
+original48,1,dev,Animate Anyone,28,0,92
+original48,1,test,MusePose,83,3,13
+original48,1,test,MimicMotion,11,88,0
+original48,1,test,Animate Anyone,5,0,94
+original48,1,reserve,MusePose,80,3,7
+original48,1,reserve,MimicMotion,14,75,1
+original48,1,reserve,Animate Anyone,14,1,75
+original48,1,matched,MusePose,26,0,4
+original48,1,matched,MimicMotion,3,27,0
+original48,1,matched,Animate Anyone,0,0,30
+original48,1,white,MusePose,26,3,1
+original48,1,white,MimicMotion,8,22,0
+original48,1,white,Animate Anyone,0,0,30
+original48,0,dev,MusePose,6,69,45
+original48,0,dev,MimicMotion,0,99,21
+original48,0,dev,Animate Anyone,6,39,75
+original48,0,test,MusePose,0,40,59
+original48,0,test,MimicMotion,0,73,26
+original48,0,test,Animate Anyone,0,15,84
+original48,0,reserve,MusePose,4,43,43
+original48,0,reserve,MimicMotion,2,70,18
+original48,0,reserve,Animate Anyone,4,20,66
+original48,0,matched,MusePose,0,4,26
+original48,0,matched,MimicMotion,0,21,9
+original48,0,matched,Animate Anyone,0,2,28
+original48,0,white,MusePose,0,17,13
+original48,0,white,MimicMotion,0,30,0
+original48,0,white,Animate Anyone,0,2,28
+selected,1,dev,MusePose,102,3,15
+selected,1,dev,MimicMotion,6,114,0
+selected,1,dev,Animate Anyone,27,0,93
+selected,1,test,MusePose,80,2,17
+selected,1,test,MimicMotion,12,87,0
+selected,1,test,Animate Anyone,6,2,91
+selected,1,reserve,MusePose,77,2,11
+selected,1,reserve,MimicMotion,10,80,0
+selected,1,reserve,Animate Anyone,18,2,70
+selected,1,matched,MusePose,23,1,6
+selected,1,matched,MimicMotion,3,27,0
+selected,1,matched,Animate Anyone,2,0,28
+selected,1,white,MusePose,27,1,2
+selected,1,white,MimicMotion,13,17,0
+selected,1,white,Animate Anyone,0,0,30
+selected,0,dev,MusePose,43,29,48
+selected,0,dev,MimicMotion,19,82,19
+selected,0,dev,Animate Anyone,35,9,76
+selected,0,test,MusePose,25,13,61
+selected,0,test,MimicMotion,15,66,18
+selected,0,test,Animate Anyone,22,1,76
+selected,0,reserve,MusePose,28,18,44
+selected,0,reserve,MimicMotion,12,60,18
+selected,0,reserve,Animate Anyone,15,9,66
+selected,0,matched,MusePose,1,3,26
+selected,0,matched,MimicMotion,1,20,9
+selected,0,matched,Animate Anyone,0,0,30
+selected,0,white,MusePose,1,21,8
+selected,0,white,MimicMotion,1,29,0
+selected,0,white,Animate Anyone,0,1,29
+all48,1,dev,MusePose,109,3,8
+all48,1,dev,MimicMotion,10,109,1
+all48,1,dev,Animate Anyone,44,0,76
+all48,1,test,MusePose,86,2,11
+all48,1,test,MimicMotion,10,89,0
+all48,1,test,Animate Anyone,11,2,86
+all48,1,reserve,MusePose,83,1,6
+all48,1,reserve,MimicMotion,7,83,0
+all48,1,reserve,Animate Anyone,25,1,64
+all48,1,matched,MusePose,24,1,5
+all48,1,matched,MimicMotion,3,27,0
+all48,1,matched,Animate Anyone,6,0,24
+all48,1,white,MusePose,29,0,1
+all48,1,white,MimicMotion,12,18,0
+all48,1,white,Animate Anyone,0,0,30
+all48,0,dev,MusePose,43,23,54
+all48,0,dev,MimicMotion,16,83,21
+all48,0,dev,Animate Anyone,35,12,73
+all48,0,test,MusePose,22,12,65
+all48,0,test,MimicMotion,15,62,22
+all48,0,test,Animate Anyone,24,2,73
+all48,0,reserve,MusePose,29,16,45
+all48,0,reserve,MimicMotion,9,60,21
+all48,0,reserve,Animate Anyone,15,9,66
+all48,0,matched,MusePose,1,2,27
+all48,0,matched,MimicMotion,1,20,9
+all48,0,matched,Animate Anyone,0,1,29
+all48,0,white,MusePose,1,17,12
+all48,0,white,MimicMotion,1,29,0
+all48,0,white,Animate Anyone,0,1,29
