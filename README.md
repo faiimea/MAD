@@ -103,3 +103,10 @@ Each frame is classified separately, and the class with the most votes wins. Tie
 |---|---|---|---|---|---|---|
 |No added noise|48|93.31|98.67|91.18|93.60|87.25|
 |Added noise σ=8|48|91.67|98.34|85.78|92.61|86.76|
+
+
+## Download Links
+
+* MoDA_weights: https://drive.google.com/file/d/1QjrATlKaIKd2fqOrxN9ng6nUP2FNicID/view?usp=drive_link
+* MoDA_init: https://drive.google.com/file/d/1gEUpEqMZdWTe4ateIeR3KQXoMLqGliHV/view?usp=drive_link
+* MoDA_figure_assets: https://drive.google.com/file/d/1fvwxa7yMDP3LcBrAySdM0rdo1LJ5tLRJ/view?usp=drive_link
